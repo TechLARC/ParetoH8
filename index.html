@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Facebook Ad Mockups — Static + Carousel</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Ad 1: Static -->
+  <article class="ad" aria-label="Facebook-style ad 1">
+    <header class="ad-top">
+      <div class="profile-pic" aria-hidden="true"></div>
+      <div class="page-info">
+        <div class="page-name">Digital Marketer</div>
+        <div class="sponsored">Sponsored</div>
+      </div>
+      <div class="fb-icon" aria-hidden="true">f</div>
+    </header>
+
+    <div class="primary-text">Your funnel is leaking sales. 🚨 Stop wasting traffic—fix it with a 2-minute AI audit.</div>
+    <img class="ad-image" src="fixleaks.jpeg" alt="Kasim-style speaker on stage / creative">
+
+    <div class="ad-footer">
+      <div class="text">
+        <div class="headline">FREE Digital Marketing Webinar</div>
+        <div class="desc">Find leaks. Fix your funnel. Turn more clicks into customers.</div>
+      </div>
+      <a class="cta" href="#" role="button">Sign Up Free</a>
+    </div>
+
+    <div class="ad-bottom" aria-hidden="true">
+      <div>👍 Like</div>
+      <div>💬 Comment</div>
+      <div>↗️ Share</div>
+    </div>
+  </article>
+
+  <!-- Ad 2: Carousel -->
+  <article class="ad" aria-label="Facebook-style ad 2 carousel">
+    <header class="ad-top">
+      <div class="profile-pic" style="background-image:url('kasim.png');"></div>
+      <div class="page-info">
+        <div class="page-name">Digital Marketer</div>
+        <div class="sponsored">Sponsored</div>
+      </div>
+      <div class="fb-icon">f</div>
+    </header>
+
+    <div class="primary-text">Stop burning money on ads. 🚫 The problem isn’t traffic—it’s leaks in your funnel. Fix them with AI in just 2 minutes.</div>
+
+    <div class="carousel-wrap" id="carousel1" aria-roledescription="carousel">
+      <div class="slides" id="slides">
+        <div class="slide" data-index="0">
+          <img src="c1.jpeg" alt="Analytics, drop-off example">
+          <div class="slide-caption">
+            <div class="title">Traffic isn’t your problem.</div>
+            <div class="sub">Leads are slipping through the cracks.</div>
+          </div>
+        </div>
+        <div class="slide" data-index="1">
+          <img src="c2.jpeg" alt="AI scanning dashboard">
+          <div class="slide-caption">
+            <div class="title">Leaks are.</div>
+            <div class="sub">An AI audit shows the drop-off points instantly.</div>
+          </div>
+        </div>
+        <div class="slide" data-index="2">
+          <img src="c3.jpeg" alt="AI audit results">
+          <div class="slide-caption">
+            <div class="title">Run the 2-minute AI audit.</div>
+            <div class="sub">Fix leaks, boost conversions—without buying more traffic.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="carousel-controls">
+        <div class="dots" id="dots"></div>
+        <div class="nav" aria-hidden="true">
+          <button id="prevBtn" aria-label="Previous">‹</button>
+          <button id="nextBtn" aria-label="Next">›</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="ad-footer">
+      <div class="text">
+        <div class="headline">FREE Digital Marketing Webinar</div>
+        <div class="desc">Run the 2-minute AI audit and start turning clicks into customers.</div>
+      </div>
+      <a class="cta" href="#" role="button">Claim Your Spot</a>
+    </div>
+
+    <div class="ad-bottom" aria-hidden="true">
+      <div>👍 Like</div>
+      <div>💬 Comment</div>
+      <div>↗️ Share</div>
+    </div>
+  </article>
+
+  <!-- MoFu: Blog Post -->
+  <section class="blog-post">
+    <h2>How AI Can Boost Conversions Without More Traffic</h2>
+    <p>
+      Most marketers think they need <em>more traffic</em> to grow. But in reality, your funnel is likely leaking leads you already have. 
+      In this post, we’ll show you how a simple 2-minute AI audit can help you find the cracks, fix them, and 
+      finally turn clicks into paying customers—without increasing your ad spend.
+    </p>
+    <img src="c4.jpeg" alt="AI Funnel Audit Example">
+    <a href="#">Read Full Article</a>
+  </section>
+
+  <!-- BoFu: Email -->
+  <section class="email">
+    <div class="banner">
+      <img src="c5.jpeg" alt="Webinar Email Banner">
+    </div>
+    <div class="email-body">
+      <p>Hey <strong>[First Name]</strong>,</p>
+      <p>
+        You’ve been following our content for a while, and I don’t want you to miss this—  
+        we’re going live with a <strong>FREE Digital Marketing Webinar</strong> that shows you how to fix funnel leaks and convert more traffic into paying customers.
+      </p>
+      <p>
+        This is the exact strategy I use with 8-figure clients, and I’ll break it down step by step.
+      </p>
+      <a class="cta" href="#">Reserve Your Seat</a>
+      <p>
+        See you there,<br>
+        <strong>Kasim Aslam</strong>
+      </p>
+    </div>
+  </section>
+
+  <script src="carousel.js"></script>
+</body>
+</html>
+
